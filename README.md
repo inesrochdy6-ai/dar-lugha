@@ -4,7 +4,7 @@ Académie web de darija marocaine, pensée mobile-first. Le site est une expéri
 
 ## Ouvrir le site
 
-https://inesrochdy6-ai.github.io/dar-lugha/
+https://www.dar-lugha.com/
 
 ## Fonctionnalités présentes
 
